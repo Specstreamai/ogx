@@ -78,6 +78,7 @@ See the [Quick Start guide](https://ogx-ai.github.io/docs/getting_started/quicks
 
 - [Documentation](https://ogx-ai.github.io/docs) — full reference
 - [OpenAI API Compatibility](https://ogx-ai.github.io/docs/api-openai) — endpoint coverage and provider matrix
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 20.45M+ structured CSV datasets across 121 families via REST API and MCP.
 - [Contributing](CONTRIBUTING.md) — how to contribute
 
 **Client SDKs:**
